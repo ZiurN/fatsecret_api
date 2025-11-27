@@ -1,0 +1,5 @@
+rauth
+fatsecret
+notion-client
+python-dotenv
+
